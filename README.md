@@ -120,7 +120,8 @@ ponovo su izvršena sva tri testna skupa.
 
 ### 9. Ograničenja istraživanja
 
-Sistematski testni skupovi izrađeni su uz AI pomoć.
+Klase i testni vektori izvedeni su ručno iz
+specifikacije i upoređeni s implementacijom.
 
 Poseban AI testni skup generisan je u nezavisnom
 razgovoru na osnovu funkcionalne specifikacije.
