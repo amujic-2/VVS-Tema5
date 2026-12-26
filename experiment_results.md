@@ -224,7 +224,7 @@ Istraživanje je provedeno nad jednim edukativnim softverskim modulom i pet namj
 
 Defekti su odabrani nakon definisanja testnih skupova radi demonstracije njihovih različitih mogućnosti i ograničenja.
 
-Sistematski testovi izrađeni su uz pomoć AI alata.
+Klase i testni vektori izvedeni su i ručno iz specifikacije i upoređeni s implementacijom.
 Odvojeni AI testni skup generisan je u nezavisnom privremenom razgovoru na osnovu specifikacije.
 
 Zabilježena vremena predstavljaju pojedinačna izvršavanja, a ne prosjek ponovljenih mjerenja.
